@@ -292,6 +292,8 @@ export interface Integration {
   status: "Active" | "Inactive" | "Error" | "Validating";
   lastUsage: string;
   lastError: string;
+  /** When the last error happened (`lastErrorAt` of GET /v1/integrations/); null or absent when none. */
+  lastErrorAt?: string | null;
   last_check: string;
   url?: string;
   metrics?: {
