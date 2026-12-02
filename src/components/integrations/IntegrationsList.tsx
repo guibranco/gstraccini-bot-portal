@@ -116,6 +116,14 @@ export function IntegrationsList({
                   <div className="text-gray-900 dark:text-white">
                     {integration.lastError || "None"}
                   </div>
+                  {integration.lastErrorAt && (
+                    <div
+                      className="text-xs text-gray-500 dark:text-gray-400 mt-1"
+                      data-testid="integration-last-error-at"
+                    >
+                      {new Date(integration.lastErrorAt).toLocaleString()}
+                    </div>
+                  )}
                 </div>
                 <div className="bg-gray-50 dark:bg-gray-700 rounded-lg p-4">
                   <button
