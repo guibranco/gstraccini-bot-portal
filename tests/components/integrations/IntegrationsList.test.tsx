@@ -33,7 +33,8 @@ describe("IntegrationsList", () => {
     const lastErrorAt = "2026-12-02T20:30:00Z";
     renderList({
       status: "Error",
-      lastError: "Invalid GitHub response. HTTP Status Code: 401 - Bad credentials",
+      lastError:
+        "Invalid GitHub response. HTTP Status Code: 401 - Bad credentials",
       lastErrorAt,
     });
 
